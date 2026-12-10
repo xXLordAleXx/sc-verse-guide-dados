@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026",
+ "atualizado": "10/12/2026",
  "status": [
   [
    "Patch LIVE",
@@ -9,12 +9,12 @@
   [
    "Próximo patch",
    "5.0 PTU",
-   "Todas as waves · build 13392454 · sem data de LIVE"
+   "Todas as waves · build 13405004 · sem data de LIVE"
   ],
   [
    "Esta semana",
    "Luminalia 2956",
-   "10/12: começa o calendário de presentes e os Twitch Drops"
+   "Começou em 10/12: calendário de presentes, Twitch Drops e concurso de screenshots"
   ]
  ],
  "cores": {
@@ -25,6 +25,30 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-10",
+   "cat": "PTU",
+   "title": "5.0 PTU: nova build 13405004 para todas as waves",
+   "summary": "A CIG publicou a build 5.0.0-PTU.13405004 em 10/12, aberta a todas as waves. Ainda sem data de LIVE.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-20/9296543"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Evento",
+   "title": "Luminalia começou, com concurso de screenshots",
+   "summary": "A CIG abriu o Luminalia 2956 e lançou o concurso de screenshots 'Spirit of Tsikti Efanga': a foto precisa mostrar uma troca de presentes de Luminalia dentro do jogo.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/luminalia-2956-spirit-of-tsikti-efanga-screenshot-/9275935"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Comunidade",
+   "title": "Spectrum: fase 3 da reformulação no ar",
+   "summary": "Saiu a terceira fase do novo Spectrum. A CIG já soltou um ajuste para ícones e botões desalinhados e diz ter otimizado o travamento que afetava contas com muito histórico no fórum.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/spectrum-redesign-phase-3-now-live/9296664"
+  },
   {
    "date": "2026-12-09",
    "cat": "PTU",
