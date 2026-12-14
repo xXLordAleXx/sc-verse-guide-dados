@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12/2026",
+ "atualizado": "14/12/2026",
  "status": [
   [
    "Patch LIVE",
@@ -9,12 +9,12 @@
   [
    "Próximo patch",
    "5.0 PTU",
-   "Todas as waves · build 13416434 · sem data de LIVE"
+   "Todas as waves · build 13429580 · sem data de LIVE"
   ],
   [
    "Esta semana",
-   "Luminalia 2956",
-   "Começou em 10/12: calendário de presentes, Twitch Drops e concurso de screenshots"
+   "Squadron 42 e roadmap",
+   "16/12: Intel Drop do SQ42 e último Roadmap Roundup · Luminalia até 22/12"
   ]
  ],
  "cores": {
@@ -25,6 +25,22 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-14",
+   "cat": "PTU",
+   "title": "5.0 PTU: nova build 13429580 para todas as waves",
+   "summary": "A CIG publicou a build 5.0.0-PTU.13429580 em 14/12, aberta a todos os backers. Ainda sem data de LIVE.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes/9304946"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "Oficial",
+   "title": "Agenda da semana: Intel Drop do Squadron 42 e último roadmap do ano",
+   "summary": "Na quarta (16/12) saem um Intel Drop do Squadron 42 e o último Roadmap Roundup de 2026; na sexta (18/12), a Jump Point de dezembro para assinantes. Os presentes de Luminalia seguem liberando um por dia até 22/12.",
+   "source": "The Impound",
+   "url": "https://theimpound.com/blogs/star-citizen-news/this-week-in-star-citizen-14-december-2026-squadron-42-roadmap"
+  },
   {
    "date": "2026-12-11",
    "cat": "PTU",
@@ -280,22 +296,6 @@
    "summary": "O 5.0 vai trazer um refresh de loot, incluindo recompensas antes exclusivas da Wikelo. Itens e locais ainda não detalhados.",
    "source": "RSI Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/roadmap-roundup-november-18-2026"
-  },
-  {
-   "date": "2026-11-13",
-   "cat": "Comunidade",
-   "title": "Testers do PTU relatam crashes e FPS baixo em Nyx I",
-   "summary": "Relatos de crashes a cada cerca de 15 min, FPS de um dígito em Nyx I e jogadores acampando perto dos Guild Halls. São relatos de testers, não confirmados pela CIG.",
-   "source": "Timesaver.gg",
-   "url": "https://timesaver.gg/blog/star-citizen-alpha-5-0-release-date-patch-notes-wipe"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "Patch",
-   "title": "Alpha 4.10.3 chega ao LIVE",
-   "summary": "Lançado na mesma semana em que o IAE 2956 começou, com Galaxy e Liberator voáveis e a Hyūn flight-ready.",
-   "source": "RSI Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-3-live-release-notes"
   }
  ]
 }
