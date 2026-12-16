@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026",
+ "atualizado": "16/12/2026",
  "status": [
   [
    "Patch LIVE",
@@ -14,7 +14,7 @@
   [
    "Esta semana",
    "Squadron 42 e roadmap",
-   "16/12: Intel Drop do SQ42 e último Roadmap Roundup · Luminalia até 22/12"
+   "16/12: SQ42 com 1 milhão de pré-vendas e último Roadmap Roundup · Luminalia até 22/12"
   ]
  ],
  "cores": {
@@ -25,6 +25,38 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-16",
+   "cat": "Oficial",
+   "title": "Squadron 42 passa de 1 milhão de pré-vendas",
+   "summary": "A CIG confirmou 1 milhão de pré-vendas do Squadron 42, com lançamento previsto para 30/06/2027. Quem já tem o SQ42 ganha de graça a pintura Agent Noir para a Origin M60 (é preciso ter a M60 para usar).",
+   "source": "The Impound",
+   "url": "https://theimpound.com/blogs/star-citizen-news/squadron-42-one-million-pre-sales-m60-agent-noir"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "PTU",
+   "title": "Origin M60 voável no 5.0 PTU",
+   "summary": "O interceptador Origin M60 já pode ser pilotado no PTU, e a CIG abriu um tópico de feedback no Spectrum para ele.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/5-0-ptu-feedback-origin-m60/9308121"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Oficial",
+   "title": "Roadmap Roundup de 16/12, o último do ano",
+   "summary": "Saiu a última atualização quinzenal do roadmap em 2026, com a nota da CIG sobre o que mudou e por quê.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/roadmap-roundup-december-16-2026/9306428"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Oficial",
+   "title": "Buy Back Tokens de 2027 anunciados",
+   "summary": "A CIG publicou o calendário de 2027: um token por trimestre na conta, para recuperar uma nave que você derreteu (melt).",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/2027-buy-back-token-schedule/9296493"
+  },
   {
    "date": "2026-12-15",
    "cat": "PTU",
