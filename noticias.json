@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026",
+ "atualizado": "17/12/2026",
  "status": [
   [
    "Patch LIVE",
@@ -8,8 +8,8 @@
   ],
   [
    "Próximo patch",
-   "5.0 PTU",
-   "Todas as waves · build 13441759 · sem data de LIVE"
+   "5.0 RC1 (PTU)",
+   "Todas as waves · build 13459838 · sem data de LIVE"
   ],
   [
    "Esta semana",
@@ -25,6 +25,22 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-17",
+   "cat": "PTU",
+   "title": "5.0 chega ao Release Candidate 1 (build 13459838)",
+   "summary": "A CIG publicou o Alpha 5.0 RC1 no PTU para todas as waves, build 5.0.0-PTU.13459838. RC é a fase de candidato a lançamento, sinal de que o LIVE está perto, mas ainda sem data oficial.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-3/9310426"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "Oficial",
+   "title": "5.0 traz a maior atualização de VR até agora",
+   "summary": "A CIG detalhou o suporte experimental a VR no 5.0: cinema virtual, configurações gráficas próprias para VR e novo IK do corpo.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/star-citizen-vr-support-alpha-5-0-update/9306597"
+  },
   {
    "date": "2026-12-16",
    "cat": "Oficial",
