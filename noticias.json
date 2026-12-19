@@ -36,6 +36,14 @@
   {
    "date": "2026-12-17",
    "cat": "Oficial",
+   "title": "5.0 traz a MISC Pelican e a MISC Raptor",
+   "summary": "A Pelican, um caminhão MISC de um lugar, é obtida por reputação e por uma nova missão de entrega. A Raptor também chegou no 5.0, e a CIG abriu pesquisas de feedback no Spectrum para as duas.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/5-0-live-feedback-misc-pelican/9310679"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "Oficial",
    "title": "CIG anuncia 5.0 no LIVE para sexta, 18/12",
    "summary": "O aviso oficial confirmou a ida do 5.0 ao LIVE na sexta-feira, 18/12, com liberação escalonada por causa da quantidade de tecnologias e mudanças do patch.",
    "source": "RSI Spectrum",
@@ -202,20 +210,20 @@
    "url": "https://robertsspaceindustries.com/comm-link/transmission/21478-Behind-The-Ships"
   },
   {
-   "date": "2026-12-03",
-   "cat": "Evento",
-   "title": "Twitch Drops de Luminalia 2956: 10/12 a 02/01",
-   "summary": "Assistir 2 h a streams com Drops libera o Piconalia Sweater; 4 h, o Good Gift Sweater. Assinar um streamer participante no período dá a faca Myondo, de fabricação Banu.",
-   "source": "RSI Comm-Link",
-   "url": "https://robertsspaceindustries.com/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956"
-  },
-  {
    "date": "2026-12-04",
    "cat": "PTU",
    "title": "5.0 PTU: nova build 13359551 para todas as waves",
    "summary": "A CIG publicou a build 5.0.0-PTU.13359551 em 04/12, aberta a todas as waves. Ainda sem data de chegada ao LIVE; confira as notas para ver se há correções de mineração.",
    "source": "RSI Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-16/9282716"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Evento",
+   "title": "Twitch Drops de Luminalia 2956: 10/12 a 02/01",
+   "summary": "Assistir 2 h a streams com Drops libera o Piconalia Sweater; 4 h, o Good Gift Sweater. Assinar um streamer participante no período dá a faca Myondo, de fabricação Banu.",
+   "source": "RSI Comm-Link",
+   "url": "https://robertsspaceindustries.com/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956"
   },
   {
    "date": "2026-12-03",
@@ -290,14 +298,6 @@
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/5/thread/average-2026-spectrum-experience"
   },
   {
-   "date": "2026-11-26",
-   "cat": "Oficial",
-   "title": "CIG confirma bugs de mineração em Nyx I",
-   "summary": "No Patch Watch do 5.0, a CIG registrou valores errados em nós de mineração, nós que não podem ser minerados e minérios faltando em Nyx I. Também reconheceu a falta de zona de armistício nos Guild Halls.",
-   "source": "RSI Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/alpha-5-0-patch-watch-new-horizons-new-opportuniti"
-  },
-  {
    "date": "2026-11-27",
    "cat": "Evento",
    "title": "IAE 2956 chega ao fim",
@@ -312,6 +312,14 @@
    "summary": "O concurso 'All in a Day's Work' (vídeos de até 60 s) e os Twitch Drops da Galaxy terminaram em 27/11. Prêmios do concurso: Galaxy, M80 e Hyūn.",
    "source": "The Impound",
    "url": "https://theimpound.com/blogs/star-citizen-news/this-week-in-star-citizen-when-iae-ends-and-what-s-coming-on-friday-27-november"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "Oficial",
+   "title": "CIG confirma bugs de mineração em Nyx I",
+   "summary": "No Patch Watch do 5.0, a CIG registrou valores errados em nós de mineração, nós que não podem ser minerados e minérios faltando em Nyx I. Também reconheceu a falta de zona de armistício nos Guild Halls.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/alpha-5-0-patch-watch-new-horizons-new-opportuniti"
   },
   {
    "date": "2026-11-26",
