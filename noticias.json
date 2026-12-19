@@ -1,20 +1,20 @@
 {
- "atualizado": "17/12/2026",
+ "atualizado": "19/12/2026",
  "status": [
   [
    "Patch LIVE",
-   "4.10.3",
-   "desde 12/11/2026"
+   "5.0",
+   "desde 18/12/2026"
   ],
   [
    "Próximo patch",
-   "5.0 RC1 (PTU)",
-   "Todas as waves · build 13459838 · sem data de LIVE"
+   "5.0.x",
+   "Sem PTU novo anunciado ainda"
   ],
   [
    "Esta semana",
-   "Squadron 42 e roadmap",
-   "16/12: SQ42 com 1 milhão de pré-vendas e último Roadmap Roundup · Luminalia até 22/12"
+   "Alpha 5.0 no LIVE",
+   "18/12: Nyx I, Starchitect e quadros de contratos · Luminalia até 22/12"
   ]
  ],
  "cores": {
@@ -25,6 +25,22 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-18",
+   "cat": "Patch",
+   "title": "Alpha 5.0 chega ao LIVE",
+   "summary": "A CIG lançou o Alpha 5.0 no LIVE em 18/12 (o launcher mostra VERSION 5.0.0-LIVE), com Nyx I, locais Starchitect e quadros de contratos. A liberação foi em etapas por causa do tamanho do patch; antes, a CIG disse não ter wipe planejado. Mineração mudou no 5.0: revise seus fits.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes/9313430"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "Oficial",
+   "title": "CIG anuncia 5.0 no LIVE para sexta, 18/12",
+   "summary": "O aviso oficial confirmou a ida do 5.0 ao LIVE na sexta-feira, 18/12, com liberação escalonada por causa da quantidade de tecnologias e mudanças do patch.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/alpha-5-0-will-be-moving-to-live-late-friday-decem/9310906"
+  },
   {
    "date": "2026-12-17",
    "cat": "PTU",
@@ -344,14 +360,6 @@
    "summary": "A CIG abriu a sexta rodada de feedback sobre o TTK das naves; combate contra jogadores e contra IA devem ser reportados separadamente.",
    "source": "RSI Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/5-0-ptu-feedback-ship-ttk-balancing-update-6"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "Oficial",
-   "title": "Roadmap: refresh de loot no Alpha 5.0",
-   "summary": "O 5.0 vai trazer um refresh de loot, incluindo recompensas antes exclusivas da Wikelo. Itens e locais ainda não detalhados.",
-   "source": "RSI Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/roadmap-roundup-november-18-2026"
   }
  ]
 }
