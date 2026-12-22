@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026",
+ "atualizado": "22/12/2026",
  "status": [
   [
    "Patch LIVE",
@@ -9,12 +9,12 @@
   [
    "Próximo patch",
    "5.0.x",
-   "Hotfix do LIVE em 21/12 · sem PTU novo anunciado"
+   "Hotfixes do LIVE em 21 e 22/12 · sem PTU novo anunciado"
   ],
   [
    "Esta semana",
-   "Alpha 5.0 no LIVE",
-   "18/12: Nyx I, Starchitect e quadros de contratos · Luminalia até 22/12"
+   "Luminalia e 5.0",
+   "22/12: último presente do calendário de Luminalia · hotfixes do 5.0"
   ]
  ],
  "cores": {
@@ -26,12 +26,20 @@
  },
  "noticias": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "cat": "Patch",
-   "title": "5.0 LIVE recebe hotfix (Hotfix Central de 21/12)",
-   "summary": "A CIG abriu o Hotfix Central do 5.0 LIVE, atualizado em 21/12, para correções fora do ciclo normal de patches. O conteúdo do hotfix não abriu; confira a lista no link.",
+   "title": "5.0 LIVE: novo hotfix (Hotfix Central de 22/12)",
+   "summary": "O Hotfix Central do 5.0 LIVE, aberto em 21/12, foi atualizado de novo em 22/12 com mais correções fora do ciclo normal. A lista de correções não abriu; confira no link.",
    "source": "RSI Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central/9321646"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "Oficial",
+   "title": "Anúncio oficial do 5.0: 'New Horizons'",
+   "summary": "A CIG publicou o anúncio 'Alpha 5.0 - New Horizons', apresentando as novas terras do patch, com destaque para Nyx I, transformado pela Genesis Terraforming.",
+   "source": "RSI Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/alpha-5-0-new-horizons/9307013"
   },
   {
    "date": "2026-12-18",
