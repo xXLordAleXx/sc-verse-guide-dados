@@ -1,15 +1,15 @@
 {
- "atualizado": "22/12/2026",
+ "atualizado": "23/12/2026",
  "status": [
   [
    "Patch LIVE",
    "5.0",
-   "desde 18/12/2026"
+   "Build 13468618 · desde 18/12/2026"
   ],
   [
    "Próximo patch",
    "5.0.x",
-   "Hotfixes do LIVE em 21 e 22/12 · sem PTU novo anunciado"
+   "Hotfix 13478997 em teste · sem PTU novo anunciado"
   ],
   [
    "Esta semana",
@@ -25,6 +25,14 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-22",
+   "cat": "Patch",
+   "title": "Hotfix do 5.0: o que está sendo corrigido",
+   "summary": "O LIVE está na build 13468618 desde 22/12, e a 13478997 está em teste em alguns servidores. Entre as correções: naves lentas para sair da atmosfera de Orison, a caixa do Blinding Hope recusando o data drive, salvage do Adagio sempre no mesmo lugar, cargas sumindo em Nyx I e travamentos de servidor. Nada de mineração.",
+   "source": "The Impound",
+   "url": "https://theimpound.com/blogs/star-citizen-news/star-citizen-5-0-hotfix-orison-blinding-hope-cargo"
+  },
   {
    "date": "2026-12-22",
    "cat": "Patch",
@@ -360,22 +368,6 @@
    "summary": "O ajuste de balanceamento de combate de veículos passou a 'Committed' no 5.0, e o roadmap ganhou cerca de uma dúzia de roupas das facções de Nyx. Na Wave 3, o display de engenharia passa a mostrar a condição da blindagem.",
    "source": "The Impound",
    "url": "https://theimpound.com/blogs/star-citizen-news/this-week-in-star-citizen-when-iae-ends-and-what-s-coming-on-friday-27-november"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "Evento",
-   "title": "Best in Show: Perseus, Ironclad Assault, M80 e Corsair",
-   "summary": "Quem tem o modelo exato no hangar ganha pintura e coin, com distribuição prevista a partir de 30/11.",
-   "source": "The Impound",
-   "url": "https://theimpound.com/blogs/star-citizen-news/this-week-in-star-citizen-when-iae-ends-and-what-s-coming-on-friday-27-november"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "PTU",
-   "title": "5.0 Wave 3 aberta a todos os backers",
-   "summary": "Mudanças incluem torretas com o dobro de HP e escudos tamanho 2 reduzidos em 20%, além de hubs de extração e assentamentos médios em Nyx I.",
-   "source": "The Impound",
-   "url": "https://theimpound.com/blogs/star-citizen-news/star-citizen-alpha-5-0-wave-3-ship-combat-loot-nyx-settlements"
   }
  ]
 }
