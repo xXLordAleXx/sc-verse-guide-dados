@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026",
+ "atualizado": "24/12/2026",
  "status": [
   [
    "Patch LIVE",
@@ -25,6 +25,14 @@
   "Comunidade": "#6fa8f0"
  },
  "noticias": [
+  {
+   "date": "2026-12-23",
+   "cat": "Oficial",
+   "title": "5.0 chegou sem wipe",
+   "summary": "A persistência de longo prazo foi mantida no 5.0: aUEC, naves compradas com aUEC e itens guardados continuaram na conta. Personagens novos começam com 20.000 aUEC.",
+   "source": "Timesaver.gg",
+   "url": "https://timesaver.gg/blog/star-citizen-alpha-5-0-release-date-patch-notes-wipe"
+  },
   {
    "date": "2026-12-22",
    "cat": "Patch",
@@ -346,28 +354,12 @@
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/alpha-5-0-patch-watch-new-horizons-new-opportuniti"
   },
   {
-   "date": "2026-11-26",
-   "cat": "PTU",
-   "title": "Alpha 5.0 no PTU: Nyx I, Starchitect e Contract Boards",
-   "summary": "O PTU (Wave 3, só servidores dos EUA) traz o planeta Nyx I, locais gerados pelo Starchitect, quadros de contratos e reputação de guildas. A CIG diz não ter wipe planejado, sem garantia. Sem data de LIVE.",
-   "source": "Timesaver.gg",
-   "url": "https://timesaver.gg/blog/star-citizen-alpha-5-0-release-date-patch-notes-wipe"
-  },
-  {
    "date": "2026-11-25",
    "cat": "PTU",
    "title": "Nova build do 5.0 PTU liberada para todas as waves",
    "summary": "A build 5.0.0-PTU.13284307 saiu em 25/11, com notas atualizadas em 29/11.",
    "source": "RSI Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6-1"
-  },
-  {
-   "date": "2026-11-23",
-   "cat": "Oficial",
-   "title": "Balanceamento de combate de naves confirmado para o 5.0",
-   "summary": "O ajuste de balanceamento de combate de veículos passou a 'Committed' no 5.0, e o roadmap ganhou cerca de uma dúzia de roupas das facções de Nyx. Na Wave 3, o display de engenharia passa a mostrar a condição da blindagem.",
-   "source": "The Impound",
-   "url": "https://theimpound.com/blogs/star-citizen-news/this-week-in-star-citizen-when-iae-ends-and-what-s-coming-on-friday-27-november"
   }
  ]
 }
